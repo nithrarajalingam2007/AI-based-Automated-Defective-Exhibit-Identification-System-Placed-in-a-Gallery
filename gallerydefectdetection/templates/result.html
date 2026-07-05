@@ -1,0 +1,13 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Result</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+    <h1>Detection Result</h1>
+    <h2>{{ result }}</h2>
+    <a href="/upload"><button>Upload Another Image</button></a>
+    <a href="/"><button>Home</button></a>
+</body>
+</html>
